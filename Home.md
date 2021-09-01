@@ -11,6 +11,7 @@ Tech stack is as follows:
 - Jest
 
 Desktop screenshots:
+
 ![](https://i.ibb.co/82PgcQF/woof-home.png)
 ![](https://i.ibb.co/0CmMqHs/add-woof.png)
 ![](https://i.ibb.co/zQK2sZH/import-woof.png)
@@ -19,6 +20,7 @@ Desktop screenshots:
 ![](https://i.ibb.co/cwBKPGy/about-woof.png)
 
 Mobile screenshots:
+
 ![](https://i.ibb.co/MfV6FQN/mobile-home.png)
 ![](https://i.ibb.co/h2sdwMD/mobile-add.png)
 ![](https://i.ibb.co/BsSXxPJ/mobile-display.png)
