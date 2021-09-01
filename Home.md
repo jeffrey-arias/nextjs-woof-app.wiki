@@ -22,6 +22,6 @@ Desktop screenshots:
 Mobile screenshots:
 
 ![](https://i.ibb.co/MfV6FQN/mobile-home.png)
-![](https://i.ibb.co/h2sdwMD/mobile-add.png)
 ![](https://i.ibb.co/BsSXxPJ/mobile-display.png)
-
+![](https://i.ibb.co/h2sdwMD/mobile-add.png)
+![](https://i.ibb.co/xXGBcRv/mobile-about.png)
